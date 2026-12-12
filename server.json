@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.coreverda-oss/context-diet-mcp-lite",
+  "title": "Context Diet MCP Lite",
+  "description": "Local MCP gateway: hides one server's tool schemas behind find_tools, get_tool_schema, call_tool.",
+  "repository": {
+    "url": "https://github.com/coreverda-oss/context-diet-mcp-lite",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "context-diet-mcp-lite",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
