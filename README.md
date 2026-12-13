@@ -1,13 +1,12 @@
 # Context Diet MCP Lite
 
-**Stop sending every tool schema on every turn.** Context Diet MCP Lite is a free, local, MIT-licensed MCP gateway. It sits in front of one MCP server and shows your agent just **3 small meta-tools** (find_tools, get_tool_schema, call_tool) instead of that server's whole tool list. The agent looks up a tool only when it needs it.
+**Discover tools and load schemas on demand.** Context Diet MCP Lite is a free, local, MIT-licensed MCP gateway. It sits in front of one MCP server and shows your agent just **3 small meta-tools** (find_tools, get_tool_schema, call_tool) instead of that server's whole tool list. The agent looks up a tool only when it needs it.
 
-Works with Cursor, Claude Desktop, Claude Code, Windsurf and any stdio MCP client. Node 18+. No API keys, no telemetry.
+Configuration examples are provided for stdio MCP clients; verify your exact client and downstream server. Check this revision's `package.json` and `package-lock.json` before installing. Although the package declares Node.js 18+, the current lockfile includes a dependency requiring Node.js 20+; Node.js 18 is not a validated dependency baseline here. Runtime compatibility still needs to be tested.
 
-> **Need more than one server?** [**Context Diet MCP Pro: A$29 one-time**](https://kits.coreverda.com.au/context-diet-mcp) adds unlimited servers, response compression, pagination and token analytics.
-> **Want the full kit?** [**AI Bottleneck MCP Suite 3-Pack: A$59 (save A$28)**](https://kits.coreverda.com.au/mcp-suite-bundle) adds Local Memory MCP and Local Scrape & PDF-to-JSON MCP.
+> [Context Diet MCP](https://kits.coreverda.com.au/context-diet-mcp) and the [AI Bottleneck MCP Suite 3-Pack](https://kits.coreverda.com.au/mcp-suite-bundle) are separate paid products. Check their current price, version, licence and checkout total. The reviewed paid Context Diet v1.0.0 ZIP uses lossy compaction; its paging cannot restore removed values. That behaviour is separate from Lite's unchanged-result forwarding.
 
-## 30-second install
+## Setup
 
 Wrap any stdio MCP server by putting it after `--`. Example with the official filesystem server:
 
@@ -39,7 +38,7 @@ Remove the wrapped server's own entry from your config so its schemas are not lo
 
 ```bash
 git clone https://github.com/coreverda-oss/context-diet-mcp-lite && cd context-diet-mcp-lite
-npm install && npm test
+npm ci && npm test
 node src/server.mjs -- npx -y @modelcontextprotocol/server-filesystem .
 ```
 
@@ -71,15 +70,15 @@ Lite wrapping the official `@modelcontextprotocol/server-filesystem` (v2.4.3, 16
 |---|---:|---:|---:|
 | Tool-schema tokens per turn | 4,311 | 213 | **95.1%** |
 
-Lite wraps one server, so your saving depends on how big that server's tool list is: the more tools it has, the more you save. Response compression (48.9% on a 200-row result in the benchmark) is Pro only.
+These are recorded fixture measurements, not guaranteed client token usage or savings. Compare the complete workflow, including discovery calls, with representative data. Paid Context Diet's response compaction is lossy and is not a Lite feature.
 
 ## Lite vs Pro vs Suite
 
-| | Lite (free, MIT) | [Pro A$29](https://kits.coreverda.com.au/context-diet-mcp) | [Suite A$59](https://kits.coreverda.com.au/mcp-suite-bundle) |
+| | Lite (free, MIT) | [Pro — current details](https://kits.coreverda.com.au/context-diet-mcp) | [Suite — current details](https://kits.coreverda.com.au/mcp-suite-bundle) |
 |---|:-:|:-:|:-:|
 | find_tools / get_tool_schema / call_tool | ✅ | ✅ | ✅ |
 | Downstream servers | 1 | Unlimited | Unlimited |
-| Response compression and pagination | | ✅ | ✅ |
+| Lossy compaction and pagination | | ✅ | ✅ |
 | Token analytics report | | ✅ | ✅ |
 | Local Memory MCP | | | ✅ |
 | Local Scrape & PDF-to-JSON MCP | | | ✅ |
