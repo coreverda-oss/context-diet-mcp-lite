@@ -1,0 +1,73 @@
+name: Lite setup and feedback
+description: Report a reproducible setup issue or share an improvement idea for Context Diet MCP Lite.
+title: "[Lite] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying Context Diet MCP Lite. This is a public issue tracker for the free MIT-licensed project, not a private support inbox or a response-time commitment.
+        
+        Please reproduce with fictional data in an empty test directory. Do not paste passwords, tokens, private paths, client information, confidential tool schemas, configuration secrets, or unredacted logs. If you suspect a security issue, do not publish exploit details here.
+        
+        Check the current [README](https://github.com/coreverda-oss/context-diet-mcp-lite#readme) and existing issues first. Paid Context Diet is a separate product; check its current terms and support route on its product page.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you reporting?
+      options:
+        - Installation or startup
+        - Tool discovery or schema lookup
+        - Tool call or result forwarding
+        - Documentation improvement
+        - Feature request or other feedback
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Lite version or Git commit
+      description: Include the exact revision if known, or say unknown.
+      placeholder: "Example: v1.0.0 or a short commit SHA"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Test environment
+      description: OS, Node.js version, MCP client and downstream server version; public names only.
+      placeholder: "Example: Linux, Node 22, client name/version, public server name/version"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal reproduction or suggested improvement
+      description: Describe the smallest fictional-data setup, exact steps and which of find_tools, get_tool_schema or call_tool was involved, if applicable. Do not include private configuration.
+      placeholder: "1. Start a test server in an empty directory. 2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour or intended benefit
+      description: What did you expect, or what would the improvement help you do?
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behaviour
+      description: For bugs, provide a short redacted error or describe the mismatch. For feature requests, describe the current limitation. If not applicable, say so.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked existing issues and the current README.
+          required: true
+        - label: My report contains no secrets, personal or customer data, confidential schemas, or unredacted private logs.
+          required: true
+        - label: I understand this is a public Lite project issue, not a paid support request.
+          required: true
