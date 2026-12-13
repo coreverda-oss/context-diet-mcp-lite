@@ -58,7 +58,7 @@ Before using any gateway on real systems, confirm:
 
 ### Useful primary references
 
-- [MCP roadmap (22 August 2026)](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/blog/content/posts/2026-08-22-mcp-roadmap.md): notes progressive discovery and large tool catalogues as an area of improvement.
+- [MCP roadmap (22 August 2026)](https://blog.modelcontextprotocol.io/posts/mcp-roadmap/): notes progressive discovery and large tool catalogues as an area of improvement.
 - [MCP client best practices](https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/docs/2026-07-28/develop/clients/client-best-practices.mdx): describes progressive tool discovery and programmatic tool calling.
 
 ### Want to try Coreverda's other tools?
