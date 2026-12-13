@@ -4,7 +4,7 @@
 
 Configuration examples are provided for stdio MCP clients; verify your exact client and downstream server. Check this revision's `package.json` and `package-lock.json` before installing. Although the package declares Node.js 18+, the current lockfile includes a dependency requiring Node.js 20+; Node.js 18 is not a validated dependency baseline here. Runtime compatibility still needs to be tested.
 
-> [Context Diet MCP](https://kits.coreverda.com.au/context-diet-mcp) and the [AI Bottleneck MCP Suite 3-Pack](https://kits.coreverda.com.au/mcp-suite-bundle) are separate paid products. Check their current price, version, licence and checkout total. The reviewed paid Context Diet v1.0.0 ZIP uses lossy compaction; its paging cannot restore removed values. That behaviour is separate from Lite's unchanged-result forwarding.
+> [Context Diet MCP](https://coreverda.gumroad.com/l/context-diet-mcp) is a separate paid product. Check its current price, version, licence and checkout total. The reviewed paid Context Diet v1.0.0 ZIP uses lossy compaction; its paging cannot restore removed values. That behaviour is separate from Lite's unchanged-result forwarding.
 
 ## Setup
 
@@ -74,7 +74,7 @@ These are recorded fixture measurements, not guaranteed client token usage or sa
 
 ## Lite vs Pro vs Suite
 
-| | Lite (free, MIT) | [Pro — current details](https://kits.coreverda.com.au/context-diet-mcp) | [Suite — current details](https://kits.coreverda.com.au/mcp-suite-bundle) |
+| | Lite (free, MIT) | [Pro — current details](https://coreverda.gumroad.com/l/context-diet-mcp) | Suite — historical, unverified |
 |---|:-:|:-:|:-:|
 | find_tools / get_tool_schema / call_tool | ✅ | ✅ | ✅ |
 | Downstream servers | 1 | Unlimited | Unlimited |
@@ -82,6 +82,10 @@ These are recorded fixture measurements, not guaranteed client token usage or sa
 | Token analytics report | | ✅ | ✅ |
 | Local Memory MCP | | | ✅ |
 | Local Scrape & PDF-to-JSON MCP | | | ✅ |
+
+## Historical reference
+
+The Suite comparison above records historical bundle features. Its current release files, claims and terms remain unverified; purchase is not recommended until its release owner reconciles them. The [AI Bottleneck MCP Suite 3-Pack historical listing](https://kits.coreverda.com.au/mcp-suite-bundle) is retained for reference.
 
 ## License
 
