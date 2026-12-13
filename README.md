@@ -1,5 +1,7 @@
 # Context Diet MCP Lite
 
+[![coreverda-oss/context-diet-mcp-lite MCP server](https://glama.ai/mcp/servers/coreverda-oss/context-diet-mcp-lite/badges/score.svg)](https://glama.ai/mcp/servers/coreverda-oss/context-diet-mcp-lite)
+
 **Discover tools and load schemas on demand.** Context Diet MCP Lite is a free, local, MIT-licensed MCP gateway. It sits in front of one MCP server and shows your agent just **3 small meta-tools** (find_tools, get_tool_schema, call_tool) instead of that server's whole tool list. The agent looks up a tool only when it needs it.
 
 Configuration examples are provided for stdio MCP clients; verify your exact client and downstream server. Check this revision's `package.json` and `package-lock.json` before installing. Although the package declares Node.js 18+, the current lockfile includes a dependency requiring Node.js 20+; Node.js 18 is not a validated dependency baseline here. Runtime compatibility still needs to be tested.
@@ -86,6 +88,10 @@ These are recorded fixture measurements, not guaranteed client token usage or sa
 ## Historical reference
 
 The Suite comparison above records historical bundle features. Its current release files, claims and terms remain unverified; purchase is not recommended until its release owner reconciles them. The [AI Bottleneck MCP Suite 3-Pack historical listing](https://kits.coreverda.com.au/mcp-suite-bundle) is retained for reference.
+
+## Glama MCP Server Listing
+
+Browse the tools, check the quality score, or test this server online using [MCP Inspector](https://glama.ai/mcp/inspector) on the [Glama listing for Context Diet MCP Lite](https://glama.ai/mcp/servers/coreverda-oss/context-diet-mcp-lite).
 
 ## License
 
